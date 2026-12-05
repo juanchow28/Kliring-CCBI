@@ -1,6 +1,6 @@
 {
-  "name": "Brankas – Catatan Keuangan",
-  "short_name": "Brankas",
+  "name": "KLIRING CCBI – Catatan Kas Kliring",
+  "short_name": "Kliring",
   "description": "Catat pemasukan dan pengeluaran, lalu unduh struknya sebagai JPG.",
   "start_url": ".",
   "display": "standalone",
