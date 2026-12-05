@@ -4,8 +4,8 @@
    Cara mengisi ada di README.md. Contoh:
 
    var FIREBASE_CONFIG = {
-     apiKey: 'AIzaSy...',
-     databaseURL: 'https://nama-proyek-default-rtdb.asia-southeast1.firebasedatabase.app'
+     apiKey: 'AIzaSyCDmlN59BwBYebLClVCqo2C8rWE4grznkU',
+     databaseURL: 'https://kliring-2a9e6-default-rtdb.asia-southeast1.firebasedatabase.app'
    };
 */
 var FIREBASE_CONFIG = {
