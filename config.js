@@ -9,6 +9,6 @@
    };
 */
 var FIREBASE_CONFIG = {
-  apiKey: '',
-  databaseURL: ''
+  apiKey: 'AIzaSyCDmlN59BwBYebLClVCqo2C8rWE4grznkU',
+  databaseURL: 'https://kliring-2a9e6-default-rtdb.asia-southeast1.firebasedatabase.app'
 };
