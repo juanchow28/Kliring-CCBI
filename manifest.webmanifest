@@ -1,0 +1,10 @@
+{
+  "name": "Brankas – Catatan Keuangan",
+  "short_name": "Brankas",
+  "description": "Catat pemasukan dan pengeluaran, lalu unduh struknya sebagai JPG.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#eef1f6",
+  "theme_color": "#0b1f3a",
+  "icons": [{"src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}

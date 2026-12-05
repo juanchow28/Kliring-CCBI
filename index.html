@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1f3a">
+<meta name="description" content="Brankas: aplikasi pencatat pemasukan dan pengeluaran dengan struk yang bisa diunduh sebagai JPG.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Brankas – Catatan Keuangan</title>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+<div class="top"><img src="assets/logo.svg" alt="" width="38" height="38"><div><b>BRANKAS</b><span>Catatan keuangan pribadi</span></div><div class="acct" id="acct" hidden><span id="who"></span><button type="button" class="link" id="logout">Keluar</button></div></div>
+<section class="auth" id="auth" hidden>
+<h2>Masuk ke Brankas</h2>
+<p>Catatan Anda tersimpan di akun dan bisa dibuka dari perangkat mana pun.</p>
+<label for="em">Email</label>
+<input id="em" type="email" autocomplete="email" placeholder="nama@email.com">
+<label for="pw">Password</label>
+<input id="pw" type="password" autocomplete="current-password" placeholder="Minimal 6 karakter">
+<p class="err" id="aerr" role="alert"></p>
+<div class="row2"><button type="button" id="login">Masuk</button><button type="button" id="signup">Daftar akun baru</button></div>
+<button type="button" class="link" id="forgot">Lupa password?</button>
+</section>
+<div id="app" hidden>
+
+<section class="bank" aria-label="Ringkasan saldo">
+  <div class="chip"></div>
+  <small>Sisa uang</small>
+  <div class="bal" id="sBal">Rp 0</div>
+  <div class="two">
+    <div><small class="u">▲ Pemasukan</small><b id="sIn">Rp 0</b></div>
+    <div><small class="d">▼ Pengeluaran</small><b id="sOut">Rp 0</b></div>
+  </div>
+</section>
+
+<section class="form" aria-label="Tambah catatan">
+  <div class="seg">
+    <button type="button" class="o on" id="bOut">Pengeluaran</button>
+    <button type="button" class="i" id="bIn">Pemasukan</button>
+  </div>
+  <label for="amt" id="lAmt">Berapa uang yang keluar?</label>
+  <input id="amt" class="amt" inputmode="numeric" placeholder="Rp 0" autocomplete="off">
+  <label for="note" id="lNote">Untuk apa pengeluaran ini?</label>
+  <input id="note" placeholder="Contoh: makan siang" maxlength="60" autocomplete="off">
+  <label for="date">Tanggal</label>
+  <input id="date" type="date">
+  <p class="err" id="err" role="alert"></p>
+  <button type="button" class="add" id="add">Simpan pengeluaran</button>
+</section>
+
+<div class="tabs" role="tablist">
+  <button type="button" id="tOut" class="on">Struk pengeluaran</button>
+  <button type="button" id="tIn">Struk pemasukan</button>
+</div>
+<div id="receipt"></div>
+<div class="acts">
+  <button type="button" class="jpg" id="jpg">Unduh struk (JPG)</button>
+  <button type="button" id="copy">Salin teks struk</button>
+  <button type="button" id="clear">Hapus semua</button>
+</div>
+<p class="msg" id="msg" aria-live="polite"></p>
+<p class="msg" id="sync"></p>
+</div>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
