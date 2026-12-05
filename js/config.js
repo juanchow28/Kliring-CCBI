@@ -9,6 +9,6 @@
    };
 */
 var FIREBASE_CONFIG = {
-  apiKey: '',
+  apiKey: 'AIzaSyCDmlN59BwBYebLClVCqo2C8rWE4grznkU',
   databaseURL: ''
 };
