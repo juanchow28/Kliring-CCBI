@@ -1,0 +1,19 @@
+{
+  "rules": {
+    "shared": {
+      "tx": {
+        ".read": "auth != null",
+        "$id": {
+          ".write": "auth != null && ((!data.exists() && newData.child('uid').val() === auth.uid) || (data.exists() && !newData.exists() && data.child('uid').val() === auth.uid))",
+          ".validate": "newData.hasChildren(['id','type','amt','note','date','uid','by']) && (newData.child('type').val() === 'in' || newData.child('type').val() === 'out') && newData.child('amt').isNumber() && newData.child('amt').val() > 0 && newData.child('note').isString() && newData.child('note').val().length <= 60"
+        }
+      }
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    }
+  }
+}
